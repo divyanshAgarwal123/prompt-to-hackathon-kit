@@ -1,0 +1,25 @@
+name: Check skill downloads
+
+on:
+  push:
+    paths:
+      - '.github/workflows/check-downloads.yml'
+      - 'downloads/**'
+      - 'scripts/check_downloads.py'
+      - 'skills/**'
+  pull_request:
+    paths:
+      - '.github/workflows/check-downloads.yml'
+      - 'downloads/**'
+      - 'scripts/check_downloads.py'
+      - 'skills/**'
+
+permissions:
+  contents: read
+
+jobs:
+  check-downloads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_downloads.py

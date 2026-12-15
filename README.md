@@ -32,6 +32,8 @@ The prompts are text-first so every team can participate with free ChatGPT. Some
 
 To download everything from GitHub, open the repository's **Code** menu and choose **Download ZIP**.
 
+When updating a skill, regenerate its ZIP and run `python3 scripts/check_downloads.py` to verify the download contains the same `SKILL.md` as the repository.
+
 ## Show this QR in the room
 
 The [download QR image](assets/github-download-qr.png) opens this repository. Project it while students form teams or put it on your final resource slide.
