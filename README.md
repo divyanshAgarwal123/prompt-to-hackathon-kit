@@ -32,7 +32,7 @@ The prompts are text-first so every team can participate with free ChatGPT. Some
 
 To download everything from GitHub, open the repository's **Code** menu and choose **Download ZIP**.
 
-When updating a skill, regenerate its ZIP and run `python3 scripts/check_downloads.py` to verify the download contains the same `SKILL.md` as the repository.
+When updating a skill, regenerate the ZIPs with `python3 scripts/check_downloads.py --rebuild`. Each archive contains just the matching skill's `SKILL.md` inside its skill directory. Run `python3 scripts/check_downloads.py` to verify the downloads without changing them. The check also flags archives for skills that have been removed.
 
 ## Show this QR in the room
 
