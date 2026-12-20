@@ -10,6 +10,8 @@ Four reusable skills and four copy-and-paste prompts help a team move from a hac
 2. Open each **Paste into ChatGPT** prompt in the table below and use them in order. Replace every `[bracketed field]` with your team's details. This route works with free ChatGPT and does not require installing a skill.
 3. Save the outputs you can verify: your chosen problem, the prompt workflow, a normal test, an edge-case test, and one honest limitation.
 
+Use the [worked example](worked-example.md) to practice passing a result from one prompt to the next and recording evidence for your pitch.
+
 If your ChatGPT workspace or Codex supports skills, each folder in [`skills/`](skills/) contains a standalone `SKILL.md`. Individual ZIPs are in [`downloads/`](downloads/): [brief decoder](downloads/hackathon-brief-decoder.zip), [idea selector](downloads/hackathon-idea-selector.zip), [demo designer](downloads/hackathon-demo-designer.zip), and [judge coach](downloads/hackathon-judge-coach.zip). Each ZIP contains one skill folder. ChatGPT skill installation currently depends on workspace eligibility and settings; a personal Free account should use the prompts above.
 
 ## The four steps
